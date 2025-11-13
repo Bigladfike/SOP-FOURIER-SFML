@@ -130,7 +130,7 @@ sf::Vector2f sampleToScreen(int idx, double val, int sampleCount, const sf::Floa
 }
 
 int main() {
-    sf::RenderWindow window(sf::VideoMode(WINDOW_W, WINDOW_H), "Fourier-visualisering (SFML) - dansk");
+    sf::RenderWindow window(sf::VideoMode(WINDOW_W, WINDOW_H), "Fourier-SOP");
     window.setFramerateLimit(60);
 
     sf::Font font;
